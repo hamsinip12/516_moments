@@ -15,3 +15,4 @@ def register_template_handlers(app):
         else:
             notification_count = None
         return dict(notification_count=notification_count)
+
